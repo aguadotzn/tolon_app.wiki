@@ -1,0 +1,1 @@
+In order to be organized we will follow the same procedure to assign tasks:
