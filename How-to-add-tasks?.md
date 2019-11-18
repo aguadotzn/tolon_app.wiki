@@ -1,4 +1,4 @@
-In order to be organized we will follow the same procedure to assign tasks:
+In order to be organized we will follow the same procedure to create issues. 
 
 ## How to create **New Issue**:
 1. Navigate to Issues page on the top bar.
